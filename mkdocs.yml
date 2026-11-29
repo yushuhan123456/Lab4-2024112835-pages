@@ -1,0 +1,16 @@
+site_name: 于姝涵的个人主页
+site_url: https://yushuhan123456.github.io/Lab4-2024112835-pages/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - 首页: index.md
+  - 学习实践: research.md
+  - 项目经历: projects.md
+  - 荣誉记录: awards.md
