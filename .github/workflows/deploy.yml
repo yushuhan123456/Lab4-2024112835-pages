@@ -7,6 +7,7 @@ on:
     paths:
       - "docs/**"
       - "mkdocs.yml"
+      - "requirements.txt"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
@@ -28,7 +29,7 @@ jobs:
           cache: pip
 
       - name: 安装 MkDocs 及主题
-        run: pip install mkdocs-material
+        run: pip install -r requirements.txt
 
       - name: 构建静态文档
         run: mkdocs build --strict

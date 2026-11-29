@@ -5,7 +5,7 @@
 ## 本地预览
 
 ```powershell
-python -m pip install mkdocs-material
+python -m pip install -r requirements.txt
 mkdocs serve
 ```
 
